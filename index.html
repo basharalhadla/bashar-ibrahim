@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bashar Ibrahim | Interpreter, Lecturer and Refugee-Law Consultant</title>
+<meta name="claude:search" content="Personal portfolio website of an interpreter, university lecturer and refugee-law consultant. Visitors read about his expertise, career timeline, degrees and publications, and open photos and diplomas in a zoomable full-screen viewer. Burgundy, warm ivory and champagne gold in an editorial academic style, with an Arabic letter monogram and a portrait set in a pointed arch. Also known as an online CV, resume site or personal website.">
+<meta name="description" content="Bashar Ibrahim is an Arabic, English and Serbian interpreter, university lecturer and refugee-law consultant based in Dubai, with over 25 years of international experience.">
+<meta name="author" content="Bashar Ibrahim">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#FAF8F5" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#161012" media="(prefers-color-scheme:dark)">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Bashar Ibrahim">
+<meta property="og:description" content="Interpreter, lecturer and refugee-law consultant. Over 25 years connecting languages, cultures, education and human rights.">
+<!-- When the site has its own domain, add: <link rel="canonical" href="https://…/"> and <meta property="og:image" content="https://…/images/portrait.webp"> -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-150 -210 1100 1100'%3E%3Crect x='-150' y='-210' width='1100' height='1100' fill='%235B1024'/%3E%3Cpath fill='%23FAF8F5' d='M757 7Q771 23 781 46Q790 69 795 98Q805 155 793 210Q781 264 753 280Q673 326 573 353Q473 380 353 386Q113 398 31 296Q-22 230 15 143Q23 125 37 106Q50 86 69 65Q75 58 82 60Q87 61 89 68Q91 74 86 79Q68 99 57 122Q47 144 52 163Q87 293 342 288Q470 286 575 262Q679 237 761 190Q758 151 713 94Q711 91 715 70Q716 68 716 67Q721 43 738 7Q744 -7 757 7Z'/%3E%3Cpath fill='%23E6BF68' d='M408 516Q410 513 416 514Q456 528 487 556Q491 560 488 564L441 640Q438 645 431 639Q427 636 410 625Q393 614 361 595Q356 592 359 589Z'/%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+/* ---------- 1. Design tokens ---------- */
+:root{
+  color-scheme:light dark;
+  --burgundy:#5B1024; --burgundy-deep:#310D19; --ivory:#FAF8F5; --gold:#E6BF68;
+  --bg:#FAF8F5; --bg-alt:#F0EBE5; --surface:#FFFFFF; --text:#292326; --muted:#706568; --line:#E4DDD7; --line-strong:#CBBFB6;
+  --brand:#5B1024; --accent-text:#7A5413; --teal:#17665F; --mark:#B98F35;
+  --band:#5B1024; --band-deep:#310D19; --niche:#E9DED1;
+  --btn:#5B1024; --btn-text:#FAF8F5; --btn-hover:#310D19; --focus:#17665F;
+  --serif:"Cormorant Garamond","Amiri",Georgia,"Times New Roman",serif;
+  --sans:"Source Sans 3","Amiri","Segoe UI",Arial,sans-serif;
+  --arabic:"Amiri","Times New Roman",serif;
+  --fs-h1:clamp(2.75rem,1.2rem + 6.2vw,6rem); --fs-h2:clamp(2.5rem,1.9rem + 2.2vw,3.5rem);
+  --fs-h3:clamp(1.5rem,1.35rem + .6vw,1.875rem); --fs-lead:clamp(1.1875rem,1.1rem + .4vw,1.375rem);
+  --fs-body:clamp(1.0625rem,1rem + .2vw,1.125rem); --fs-meta:.9375rem;
+  --gutter:clamp(20px,5vw,72px); --section:clamp(56px,24px + 7.2vw,128px); --gap:clamp(16px,2.4vw,32px);
+  --header:76px; --ease:cubic-bezier(.2,.7,.2,1);
+  --khatam:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80'%3E%3Cpath fill='none' stroke='%23E6BF68' d='M40 0 51.7 11.7H68.3V28.3L80 40 68.3 51.7V68.3H51.7L40 80 28.3 68.3H11.7V51.7L0 40 11.7 28.3V11.7H28.3Z'/%3E%3C/svg%3E");
+}
+/* Dark mode has its own palette: plum-black grounds, and champagne takes over from burgundy as the ink accent. */
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){
+  --bg:#161012; --bg-alt:#1F1619; --surface:#271C20; --text:#F3EBE2; --muted:#BDAEAC; --line:#3A2C30; --line-strong:#584449;
+  --brand:#F3E3D3; --accent-text:#E6BF68; --teal:#86CBC2; --mark:#E6BF68;
+  --band:#430D1C; --band-deep:#240912; --niche:#D8CABB; --btn:#E6BF68; --btn-text:#2A0B15; --btn-hover:#F3D590; --focus:#E6BF68}}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark;
+  --bg:#161012; --bg-alt:#1F1619; --surface:#271C20; --text:#F3EBE2; --muted:#BDAEAC; --line:#3A2C30; --line-strong:#584449;
+  --brand:#F3E3D3; --accent-text:#E6BF68; --teal:#86CBC2; --mark:#E6BF68;
+  --band:#430D1C; --band-deep:#240912; --niche:#D8CABB; --btn:#E6BF68; --btn-text:#2A0B15; --btn-hover:#F3D590; --focus:#E6BF68}
+
+/* ---------- 2. Base ---------- */
+*,*::before,*::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--header) + 16px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:400 var(--fs-body)/1.65 var(--sans);overflow-x:clip}
+h1,h2,h3,h4,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:600;color:var(--brand);text-wrap:balance}
+h2{font-size:var(--fs-h2);line-height:1.06;font-weight:500;letter-spacing:-.005em}
+h3{font-size:var(--fs-h3);line-height:1.18}
+h4{font-size:1.4375rem;line-height:1.2}
+p{max-width:66ch;text-wrap:pretty}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+[lang=ar]{font-family:var(--arabic);letter-spacing:0;line-height:1.75}
+:focus-visible{outline:2px solid var(--focus);outline-offset:4px}
+.on-dark{--focus:#E6BF68;color:var(--ivory)}
+.on-dark h2,.on-dark h3{color:var(--ivory)}
+.skip{position:fixed;left:16px;top:-80px;z-index:50;padding:14px 22px;background:var(--btn);color:var(--btn-text)}.skip:focus{top:12px}
+.defs{position:absolute}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+/* ---------- 3. Layout ---------- */
+.wrap{width:min(1280px,100% - 2*var(--gutter));margin-inline:auto}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:var(--gap)}
+.section{padding-block:var(--section)}
+.alt{background:var(--bg-alt)}
+.sub{margin-top:clamp(48px,6vw,88px)}
+.lead{font-size:var(--fs-lead);line-height:1.55}.under{margin-top:22px}
+.stack>*+*{margin-top:1.1em}
+
+/* ---------- 4. Shared pieces ---------- */
+/* The rhombic dot is the nuqta, the pen mark that Arabic calligraphers measure letters by. */
+.label{display:flex;align-items:center;gap:12px;margin-bottom:18px;font:600 .875rem/1.4 var(--sans);letter-spacing:.13em;text-transform:uppercase;color:var(--accent-text)}
+.label::before{content:"";flex:none;width:8px;height:8px;background:var(--mark);transform:rotate(45deg)}
+.on-dark .label{color:var(--gold)}.on-dark .label::before{background:var(--gold)}
+.meta{font-size:var(--fs-meta);line-height:1.5;color:var(--muted)}
+.rule{display:flex;align-items:center;gap:18px;color:var(--mark)}.rule::before,.rule::after{content:"";flex:1;height:1px;background:var(--line-strong)}.rule svg{width:22px;height:22px;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border:1px solid var(--btn);background:var(--btn);color:var(--btn-text);font:600 1.0625rem/1.2 var(--sans);text-decoration:none;cursor:pointer;transition:background-color .25s,color .25s,border-color .25s}
+.btn:hover{background:var(--btn-hover);border-color:var(--btn-hover)}
+.btn-line{background:none;color:var(--brand);border-color:var(--line-strong)}.btn-line:hover{background:none;color:var(--brand);border-color:var(--brand)}
+.on-dark .btn{background:var(--gold);border-color:var(--gold);color:#310D19}.on-dark .btn:hover{background:#F3D590;border-color:#F3D590}
+.on-dark .btn-line{background:none;border-color:#ffffff5c;color:var(--ivory)}.on-dark .btn-line:hover{background:none;border-color:var(--gold);color:var(--gold)}
+.arrow{display:inline-block;transition:transform .3s var(--ease)}a:hover>.arrow{transform:translateX(5px)}a:hover>.arrow.up{transform:translate(3px,-3px)}
+.link{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--teal);font-weight:600;text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 calc(100% - 8px)/0 1px no-repeat;transition:background-size .35s var(--ease)}.link:hover{background-size:100% 1px}
+
+/* Photographs */
+.shot{position:relative;display:block;text-decoration:none;overflow:hidden;background:var(--bg-alt);cursor:zoom-in}
+.shot img{width:100%;height:100%;object-fit:cover;transition:transform .45s var(--ease)}
+.shot:hover img{transform:scale(1.025)}
+.shot::after{content:"";position:absolute;right:10px;bottom:10px;width:34px;height:34px;background:#FAF8F5E6 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 34 34' fill='none' stroke='%235B1024' stroke-width='1.6'%3E%3Cpath d='M19.5 10H24v4.5M24 10l-5.5 5.5M14.500 24H10v-4.500M10 24l5.500-5.500'/%3E%3C/svg%3E") center/100%;opacity:.0;transition:opacity .25s}
+.shot:hover::after,.shot:focus-visible::after{opacity:1}
+@media(hover:none){.shot::after{opacity:.85;width:28px;height:28px}}
+.shot:focus-visible{outline-offset:3px}
+figcaption{margin-top:10px;font-size:var(--fs-meta);line-height:1.45;color:var(--muted)}.on-dark figcaption{color:#E3D3CF}
+.missing{display:grid;place-items:center;min-height:120px;padding:20px;border:1px solid var(--line-strong);cursor:default}.missing img,.missing::after{display:none}
+.missing::before{content:attr(data-alt);font-size:var(--fs-meta);line-height:1.45;color:var(--muted);text-align:center}
+
+/* ---------- 5. Header ---------- */
+.site-header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid transparent;transition:border-color .3s}
+.site-header.stuck{border-color:var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:var(--header)}
+.brand{display:flex;align-items:center;gap:14px;min-height:48px;text-decoration:none;color:var(--brand);font:600 1.5rem/1 var(--serif);white-space:nowrap}
+.brand svg{--nuqta:var(--mark)}.brand>svg{width:42px;height:42px;flex:none}
+.nav ul{display:flex;align-items:center;gap:clamp(18px,2.2vw,32px)}
+.nav a{display:inline-flex;align-items:center;min-height:44px;font-size:1rem;text-decoration:none;color:var(--text);background:linear-gradient(var(--mark),var(--mark)) 0 calc(100% - 8px)/0 2px no-repeat;transition:background-size .35s var(--ease)}
+.nav a:hover,.nav a[aria-current]{background-size:100% 2px}.nav a[aria-current]{color:var(--brand);font-weight:600}
+.nav .cta{padding:0 22px;border:1px solid var(--brand);color:var(--brand);font-weight:600;background-image:none;transition:background-color .25s,color .25s}.nav .cta:hover,.nav .cta[aria-current]{background-color:var(--btn);border-color:var(--btn);color:var(--btn-text)}
+.menu-btn{display:none}
+.progress{position:absolute;left:0;bottom:-1px;width:100%;height:2px;background:var(--mark);transform:scaleX(0);transform-origin:0 0}
+@media(max-width:1023px){
+  .bar{flex-wrap:wrap}.nav ul{flex-wrap:wrap;padding-bottom:12px}
+  .js .bar{flex-wrap:nowrap}
+  .js .menu-btn{display:inline-grid;place-items:center;width:48px;height:48px;margin-right:-10px;padding:0;border:0;background:none;color:var(--brand);cursor:pointer}
+  .menu-btn span{grid-area:1/1;width:26px;height:2px;background:currentColor;transition:transform .3s var(--ease)}.menu-btn span:first-child{transform:translateY(-5px)}.menu-btn span:last-child{transform:translateY(5px)}
+  .menu-btn[aria-expanded=true] span:first-child{transform:rotate(45deg)}.menu-btn[aria-expanded=true] span:last-child{transform:rotate(-45deg)}
+  .js .nav{position:fixed;inset:var(--header) 0 0;padding:12px var(--gutter) 40px;background:var(--bg);overflow-y:auto;visibility:hidden;opacity:0;transform:translateY(-12px);transition:opacity .28s,transform .28s var(--ease),visibility 0s .28s}
+  .js .nav.open{visibility:visible;opacity:1;transform:none;transition-delay:0s}
+  .js .nav ul{display:block}.js .nav li{border-bottom:1px solid var(--line)}.js .nav li:last-child{border:0;padding-top:24px}
+  .js .nav a{display:flex;min-height:62px;font:500 1.875rem/1.1 var(--serif);background-image:none;color:var(--brand)}
+  .js .nav .cta{justify-content:center;font:600 1.125rem/1 var(--sans);min-height:54px}
+}
+
+/* ---------- 6. Hero ---------- */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,43vw);grid-template-areas:"text art" "names art";grid-template-rows:1fr auto;min-height:min(calc(100svh - var(--header)),820px)}
+.hero-text,.hero-names{padding-left:max(var(--gutter),(100vw - 1280px)/2);padding-right:clamp(24px,4vw,64px)}
+.hero-text{grid-area:text;align-self:center;padding-block:clamp(28px,6vh,72px)}
+.hero h1{font-size:var(--fs-h1);line-height:.98;font-weight:500;letter-spacing:-.015em}
+.role{margin-top:20px;font:500 clamp(1.5rem,1.1rem + 1.5vw,2.25rem)/1.18 var(--serif);color:var(--text)}
+.keep{white-space:nowrap}
+.hero .lead{margin-top:22px;max-width:44ch;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.hero-names{grid-area:names;display:grid;grid-template-columns:1fr 1fr;padding-bottom:clamp(24px,5vh,48px)}
+.hero-names>div{padding-top:18px;border-top:1px solid var(--line-strong)}
+.hero-names>div:first-child{padding-right:clamp(16px,2vw,28px)}.hero-names>div+div{padding-left:clamp(16px,2vw,28px);border-left:1px solid var(--line-strong)}
+.hero-names .n{color:var(--brand);font-size:clamp(1.625rem,1.2rem + 1.1vw,2.125rem);line-height:1.35}
+.hero-names [lang=sr] .n{font-family:var(--serif);font-weight:600}
+.hero-names .meta{line-height:1.45}.hero-names [lang=ar] .meta{font-size:1.0625rem;line-height:1.7}
+.hero-art{grid-area:art;position:relative;display:grid;place-items:end center;overflow:hidden;background:var(--band-deep);isolation:isolate}
+.hero-art::before,.pattern::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--khatam) center/80px;opacity:.09}
+.arch{position:relative;width:min(76%,480px);aspect-ratio:4/5;margin-top:56px}
+.arch div{position:absolute;inset:0;clip-path:url(#arch);background:var(--niche)}
+.arch img{position:absolute;left:0;bottom:0;width:100%}
+.arch svg{position:absolute;left:-5%;top:-5%;width:110%;height:110%;overflow:visible}
+@media(max-width:1023px){.hero{min-height:0}.hero-names{grid-template-columns:1fr;gap:16px}.hero-names>div+div{padding-left:0;border-left:0}.hero-names>div:first-child{padding-right:0}}
+@media(max-width:719px){
+  .hero{display:block}.hero-text{padding:28px var(--gutter) 36px}.hero h1{white-space:nowrap}.hero .lead{margin-top:16px}.role{margin-top:14px}.actions{margin-top:24px}
+  .arch{width:min(66%,290px);margin-top:44px}.hero-names{padding:26px var(--gutter) 0;grid-template-columns:1fr 1fr;gap:0 20px}
+}
+
+/* ---------- 7. About ---------- */
+.about h2{grid-column:1/8}.about .label{grid-column:1/-1}
+.about-main{grid-column:1/7;margin-top:36px}.about-main .lead{font:500 clamp(1.5rem,1.2rem + 1vw,1.875rem)/1.36 var(--serif);color:var(--text)}
+.about-side{grid-column:8/-1;margin-top:36px}
+.about-side h3{margin-bottom:16px}
+.langs li{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:4px 16px;align-items:center;padding:12px 0;border-top:1px solid var(--line)}.langs li:last-child{border-bottom:1px solid var(--line)}
+.langs b{font:600 1.625rem/1.4 var(--serif);color:var(--brand)}.langs b[lang=ar]{font:400 1.75rem/1.4 var(--arabic)}
+.langs span{line-height:1.35}.langs small{display:block;font-size:var(--fs-meta);color:var(--muted)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:clamp(48px,6vw,88px);border-block:1px solid var(--line-strong)}
+.facts div{display:flex;flex-direction:column-reverse;justify-content:flex-end;padding:clamp(20px,2.6vw,36px) clamp(12px,2vw,28px)}.facts div+div{border-left:1px solid var(--line)}.facts div:first-child{padding-left:0}
+.facts dd{font:500 clamp(3.25rem,2rem + 4vw,5.25rem)/.95 var(--serif);font-variant-numeric:lining-nums;color:var(--brand)}.facts dd span{color:var(--accent-text)}
+.facts dt{margin-top:12px;line-height:1.35;color:var(--muted)}
+@media(max-width:899px){.about h2,.about-main,.about-side{grid-column:1/-1}.about-side{margin-top:48px}}
+@media(max-width:719px){.facts{grid-template-columns:1fr 1fr}.facts div{padding:20px 16px}.facts div:nth-child(odd){padding-left:0;border-left:0}.facts div:nth-child(n+3){border-top:1px solid var(--line)}}
+
+/* ---------- 8. Expertise ---------- */
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(36px,4.5vw,64px)}
+.trio li{display:flex;flex-direction:column;padding:0 clamp(18px,2.6vw,40px)}.trio li:first-child{padding-left:0}.trio li:last-child{padding-right:0}.trio li+li{border-left:1px solid var(--line-strong)}
+.trio svg{width:64px;height:64px;color:var(--brand)}.trio .no{font:500 1.375rem/1 var(--serif);font-variant-numeric:lining-nums;color:var(--accent-text)}
+.trio .top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:28px}.trio p{margin:14px 0 18px}.trio .link{margin-top:auto;align-self:flex-start}
+@media(max-width:899px){.trio{grid-template-columns:1fr}.trio li,.trio li:first-child,.trio li:last-child{padding:28px 0}.trio li+li{border-left:0;border-top:1px solid var(--line-strong)}.trio .top{margin-bottom:16px}.trio svg{width:52px;height:52px}}
+
+/* ---------- 9. Interpreting ---------- */
+.intro{align-items:end}.intro-text{grid-column:1/8}.intro-text .lead{margin-top:24px}
+.now{grid-column:8/-1;padding:clamp(24px,2.6vw,36px);background:var(--band)}.now h3{margin-bottom:4px}.now p{font-size:1.0625rem;line-height:1.55}.now .meta{color:#EBD9D4;margin-bottom:14px}.now .label{margin-bottom:14px}
+.lead-photos{margin-top:clamp(36px,4.5vw,64px);row-gap:var(--gap)}.lead-photos figure:first-child{grid-column:1/9;grid-row:1/3}.lead-photos figure+figure{grid-column:9/-1}
+.lead-photos figure:first-child .shot{aspect-ratio:3/2}.lead-photos figure+figure .shot{aspect-ratio:16/10}
+.dip{align-items:center;row-gap:32px}.dip-text{grid-column:1/7}.dip figure{grid-column:7/-1}.dip .shot{aspect-ratio:16/9}
+.big li{padding:14px 0;border-top:1px solid var(--line);font:500 clamp(1.5rem,1.2rem + 1vw,1.9375rem)/1.2 var(--serif);color:var(--brand)}.big{margin-top:20px}
+.trust{row-gap:48px}.trust>div:nth-child(1){grid-column:1/6}.trust>div:nth-child(2){grid-column:6/10}.trust>div:nth-child(3){grid-column:10/-1}
+.trust h3{margin-bottom:14px}.key{font:600 1.5rem/1.3 var(--serif);color:var(--brand)}.rows li{padding:10px 0;border-top:1px solid var(--line);line-height:1.42}.rows .key{padding:8px 0}
+@media(max-width:1023px){.trust>div:nth-child(1){grid-column:1/-1}.trust>div:nth-child(2){grid-column:1/7}.trust>div:nth-child(3){grid-column:7/-1}}
+@media(max-width:899px){.intro-text,.now,.dip-text,.dip figure{grid-column:1/-1}.now{margin-top:32px}}
+@media(max-width:719px){.lead-photos figure:first-child{grid-column:1/-1;grid-row:auto}.lead-photos figure:nth-child(2){grid-column:1/7}.lead-photos figure:nth-child(3){grid-column:7/-1}.trust>div:nth-child(n){grid-column:1/-1}.trust{row-gap:36px}}
+
+/* ---------- 10. Refugee protection ---------- */
+.route{margin-top:clamp(36px,4.5vw,64px);align-items:start}
+.line{grid-column:1/7;position:relative}.line::before{content:"";position:absolute;left:4px;top:12px;bottom:12px;width:1px;background:var(--line-strong)}
+.line li{position:relative;padding:0 0 40px 36px}.line li:last-child{padding-bottom:0}
+.line li::before{content:"";position:absolute;left:0;top:8px;width:9px;height:9px;background:var(--bg-alt);border:1.5px solid var(--mark);transform:rotate(45deg)}
+.date{font-weight:600;font-size:1rem;color:var(--accent-text)}.line h3{margin:4px 0 2px}.line .pos{color:var(--text);font-weight:600}.line .loc{font-size:var(--fs-meta);color:var(--muted);margin-bottom:8px}
+.field{grid-column:7/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 14px;margin-left:clamp(0px,2vw,32px)}
+.field figure:first-child{grid-column:1/-1}.field .shot{aspect-ratio:3/4}.field figure:first-child .shot{aspect-ratio:4/3}.field img{object-position:50% 0}
+@media(min-width:900px) and (min-height:620px){.field{position:sticky;top:calc(var(--header) + 24px)}.field figure:first-child .shot{max-height:44vh;width:100%}.field figure:first-child img{object-position:50% 45%}.field figure+figure .shot{max-height:24vh;width:100%}}
+@media(max-width:899px){.line,.field{grid-column:1/-1;margin-left:0}.field{order:-1;margin-bottom:44px}.field figure:first-child .shot{aspect-ratio:3/2}.field figure:first-child img{object-position:50% 40%}.line li{padding-bottom:32px}}
+
+/* ---------- 11. Teaching ---------- */
+.lesson{align-items:end;row-gap:28px}.lesson-text{grid-column:1/6}.lesson figure{grid-column:6/-1;grid-row:1}.lesson .shot{aspect-ratio:16/9}.lesson .lead{margin-top:22px}
+.sub+.chair{margin-top:22px}.chair{align-items:baseline;row-gap:10px;padding-block:32px;border-block:1px solid var(--line-strong)}.chair .date{grid-column:1/4;font:500 clamp(1.75rem,1.4rem + 1.2vw,2.375rem)/1.1 var(--serif);font-variant-numeric:lining-nums}
+.chair-main{grid-column:4/9}.chair .meta{margin-top:6px}.chair h4{font-size:clamp(1.875rem,1.5rem + 1.3vw,2.5rem);line-height:1.08}.chair p:last-child{grid-column:9/-1}
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px var(--gap);margin-top:32px}.posts.two{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:20px}
+.posts h4{margin:4px 0}.posts .meta{margin-bottom:8px}.posts.two li{padding-top:22px;border-top:1px solid var(--line)}
+@media(max-width:899px){.lesson-text,.lesson figure,.chair .date,.chair-main,.chair p:last-child{grid-column:1/-1;grid-row:auto}.posts,.posts.two{grid-template-columns:1fr;gap:28px}}
+
+/* ---------- 12. Education ---------- */
+.edu-head{position:relative;isolation:isolate;overflow:clip;overflow-clip-margin:0;background:var(--band);padding-top:var(--section)}
+.edu-grid{align-items:start;padding-bottom:var(--section)}.edu-text{grid-column:1/6}.edu-text .lead{margin-top:24px}.edu-text p:last-child{margin-top:20px;color:#EBD9D4}
+.grads{grid-column:6/-1;position:relative;padding:0 0 64px 9%}.grads figure:first-child .shot{aspect-ratio:16/10}.grads figure+figure{position:absolute;left:0;bottom:0;width:31%}.grads figure+figure .shot{aspect-ratio:1/1;border:6px solid var(--band)}.grads figure:first-child figcaption{padding-left:28%}
+.group+.group{margin-top:clamp(56px,6vw,88px)}.group>h3{margin-bottom:26px}
+.docs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px var(--gap)}
+.docs .shot{aspect-ratio:1/.86;padding:clamp(16px,2vw,28px);background:var(--surface);border:1px solid var(--line)}
+.docs .shot img{object-fit:contain;filter:drop-shadow(0 1px 1px #29232626) drop-shadow(0 10px 14px #2923262e)}
+.docs h4{margin:18px 0 4px}.docs .inst{line-height:1.4}.docs .honour{display:flex;align-items:center;gap:10px;margin-top:6px;font-weight:600;color:var(--accent-text)}.honour::before{content:"";width:7px;height:7px;background:var(--mark);transform:rotate(45deg)}
+.docs .noscan{padding-top:22px;border-top:1px solid var(--line-strong)}.docs .noscan h4{margin-top:0}
+@media(max-width:1023px){.docs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:899px){.edu-text,.grads{grid-column:1/-1}.grads{margin-top:40px}}
+@media(max-width:599px){.docs{grid-template-columns:1fr;gap:22px}.docs li:not(.noscan){display:grid;grid-template-columns:124px minmax(0,1fr);gap:18px;align-items:start}.docs .shot{padding:10px;aspect-ratio:1/1.1}.docs h4{margin-top:0;font-size:1.3125rem}.docs .inst{font-size:1rem}.grads{padding-bottom:36px}.grads figure+figure .shot{border-width:4px}}
+
+/* ---------- 13. Accordions: courses and research ---------- */
+.fold-intro{grid-column:1/5}.fold-intro p:last-child:not(.label){margin-top:20px;color:var(--muted)}.folds{grid-column:5/-1;border-bottom:1px solid var(--line-strong)}
+details{border-top:1px solid var(--line-strong)}
+summary{display:grid;grid-template-columns:minmax(0,1fr) auto 24px;align-items:center;gap:18px;min-height:76px;padding:12px 0;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+summary h3{transition:color .25s}summary:hover h3{color:var(--accent-text)}summary .meta{white-space:nowrap}
+summary i{position:relative;width:18px;height:18px;color:var(--brand)}summary i::before,summary i::after{content:"";position:absolute;left:0;top:8px;width:18px;height:1.5px;background:currentColor;transition:transform .35s var(--ease)}summary i::after{transform:rotate(90deg)}details[open]:not(.closing) summary i::after{transform:rotate(0)}
+.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 var(--gap);padding-bottom:30px}.items li{padding:13px 0;border-top:1px solid var(--line);line-height:1.42}.items span{display:block;font-size:var(--fs-meta);line-height:1.45;color:var(--muted)}
+@media(max-width:899px){.fold-intro,.folds{grid-column:1/-1}.folds{margin-top:32px}}
+@media(max-width:599px){.items{grid-template-columns:1fr}summary{gap:12px}}
+
+/* ---------- 14. Publications ---------- */
+.press{margin-top:clamp(36px,4.5vw,64px);border-block:1px solid var(--line-strong)}
+.press article{padding-block:clamp(28px,3.4vw,48px);display:flex;flex-direction:column}.press article:first-child{grid-column:1/8;padding-right:clamp(0px,3vw,48px)}.press article:last-child{grid-column:8/-1;padding-left:clamp(0px,3vw,48px);border-left:1px solid var(--line-strong)}
+.press h3{margin:14px 0 20px;font-weight:500}.press h3 a{text-decoration:none}.press article:first-child h3{font-size:clamp(1.75rem,1.2rem + 2vw,2.75rem);line-height:1.1}.press article:last-child h3{font-size:clamp(1.625rem,1.2rem + 1.2vw,2.125rem);line-height:1.14}
+.press .pub{font-weight:600;color:var(--accent-text)}.press .link{margin-top:auto;align-self:flex-start}
+@media(max-width:899px){.press article:nth-child(n){grid-column:1/-1;padding-inline:0;border-left:0}.press article:last-child{border-top:1px solid var(--line-strong)}}
+
+/* ---------- 15. Culture ---------- */
+.life{row-gap:clamp(48px,6vw,88px);margin-top:clamp(36px,4.5vw,64px);align-items:center}
+.life-a{grid-column:1/8}.life-b{grid-column:9/-1}.life-c{grid-column:1/6}.life-d{grid-column:6/-1}.life .shot{aspect-ratio:16/10}.life-d .shot{aspect-ratio:3/2}
+.life p{margin-top:12px}.life p+h3{margin-top:36px}
+.poets{margin-top:22px;font:400 clamp(1.5rem,1.2rem + 1vw,1.9375rem)/1.75 var(--arabic);color:var(--brand)}.poets li+li{border-top:1px solid var(--line)}
+.civic{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px var(--gap);margin-top:clamp(48px,6vw,88px)}.civic li{padding-top:22px;border-top:1px solid var(--line-strong)}.civic p{margin-top:10px}
+@media(max-width:899px){.life>*{grid-column:1/-1}.life{row-gap:36px}.life-d{order:0}.civic{grid-template-columns:1fr;gap:28px}}
+
+/* ---------- 16. Contact and footer ---------- */
+.contact{position:relative;isolation:isolate;overflow:hidden;background:var(--band-deep)}
+.contact-main{grid-column:1/8}.contact-main .lead{margin-top:20px;max-width:46ch}
+.mail{display:inline-block;margin-top:32px;font:500 clamp(1.5rem,1rem + 2.6vw,2.875rem)/1.2 var(--serif);color:var(--ivory);text-decoration-color:var(--gold);text-decoration-thickness:1px;text-underline-offset:.2em;overflow-wrap:anywhere}
+.reach{grid-column:9/-1;align-self:end}.reach div{padding:14px 0;border-top:1px solid #ffffff2e}.reach dt{font-size:var(--fs-meta);color:#D9C4C0}.reach dd a{display:inline-block;padding:8px 0;margin:-8px 0;text-underline-offset:.25em;text-decoration-color:#ffffff70}.reach a:hover{color:var(--gold)}
+.seal{position:absolute;right:max(-60px,-4vw);top:50%;width:min(62%,760px);z-index:-1;color:#FAF8F5;opacity:.05;transform:translateY(-54%)}
+.foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px;padding-block:20px;border-top:1px solid #ffffff2e;font-size:var(--fs-meta);color:#D9C4C0}.foot a{display:inline-flex;align-items:center;gap:8px;min-height:44px;text-decoration:none}.foot a:hover{color:var(--gold)}
+.tick:empty{display:none}.copied .tick{animation:pop .4s var(--ease)}@keyframes pop{0%{transform:scale(0)}70%{transform:scale(1.25)}}
+@media(max-width:899px){.contact-main,.reach{grid-column:1/-1}.reach{margin-top:40px}}
+@media(max-width:479px){.contact .btn,.hero .btn{width:100%}}
+
+/* ---------- 17. Viewer ---------- */
+.viewer{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#1A0D12;color:var(--ivory);--focus:#E6BF68}
+.viewer[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto;animation:fade .28s}@keyframes fade{from{opacity:0}}
+.v-top,.v-bottom{display:flex;align-items:center;gap:8px 20px;padding:10px clamp(12px,2.4vw,28px)}.v-top{justify-content:space-between}.v-count{font-size:var(--fs-meta);color:#D9C4C0;font-variant-numeric:tabular-nums}
+.stage{position:relative;overflow:hidden;display:grid;place-items:center;grid-template:minmax(0,1fr)/minmax(0,1fr);padding:0 clamp(8px,6vw,84px);touch-action:none;user-select:none}.stage img{max-width:100%;max-height:100%;cursor:zoom-in;will-change:transform;-webkit-user-drag:none}.stage.zoomed img{cursor:grab}.stage.ease img{transition:transform .28s var(--ease)}
+.v-btn{display:inline-grid;place-items:center;min-width:46px;height:46px;padding:0 12px;border:1px solid #ffffff52;background:#1A0D12;color:var(--ivory);font:600 1rem/1 var(--sans);cursor:pointer;transition:border-color .2s,color .2s}.v-btn:hover{border-color:var(--gold);color:var(--gold)}.v-btn:disabled{opacity:.4;cursor:default;border-color:#ffffff52;color:var(--ivory)}
+.v-tools{display:flex;gap:8px}.v-level{min-width:64px}.v-cap{flex:1;max-width:none;text-align:center}.v-cap b{display:block;font:600 1.375rem/1.2 var(--serif)}.v-cap span{font-size:var(--fs-meta);line-height:1.4;color:#D9C4C0}
+@media(max-width:599px){.v-bottom{flex-wrap:wrap}.v-cap{order:-1;flex:1 0 100%;padding-bottom:4px}.v-bottom{justify-content:space-between}.v-bottom .v-btn{flex:1}}
+
+/* ---------- 18. Motion and print ---------- */
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+.rise{animation:rise .45s var(--ease)}
+.hero-text>*{animation:rise .45s var(--ease) backwards}.hero-text>:nth-child(2){animation-delay:.05s}.hero-text>:nth-child(3){animation-delay:.1s}.hero-text>:nth-child(4){animation-delay:.15s}.hero-text>:nth-child(5){animation-delay:.2s}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{.site-header{position:static}.menu-btn,.actions,.shot::after{display:none!important}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Bashar Ibrahim","alternateName":["بشار إبراهيم","Башар Ибрахим","Bashar AlHadla"],"jobTitle":"Lead Translator/Interpreter","description":"Interpreter, lecturer and refugee-law consultant","worksFor":{"@type":"Organization","name":"Kellogg Brown & Root (KBR)"},"address":{"@type":"PostalAddress","addressLocality":"Dubai","addressCountry":"AE"},"knowsLanguage":["ar","en","sr","fr"],"alumniOf":["University of London","University of Toronto","Union University Faculty of Law, Belgrade","University of Belgrade","University of Mosul","Quantic School of Business and Technology"],"sameAs":["https://www.linkedin.com/in/bashar-ibrahim-3a5083364/"]}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Shared vector shapes -->
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false"><defs>
+<clipPath id="arch" clipPathUnits="objectBoundingBox"><path d="M0 1V.4C0 .2.28.12.5 0 .72.12 1 .2 1 .4V1Z"/></clipPath>
+<symbol id="ba" viewBox="0 0 800 645"><path fill="currentColor" d="M757 7Q771 23 781 46Q790 69 795 98Q805 155 793 210Q781 264 753 280Q673 326 573 353Q473 380 353 386Q113 398 31 296Q-22 230 15 143Q23 125 37 106Q50 86 69 65Q75 58 82 60Q87 61 89 68Q91 74 86 79Q68 99 57 122Q47 144 52 163Q87 293 342 288Q470 286 575 262Q679 237 761 190Q758 151 713 94Q711 91 715 70Q716 68 716 67Q721 43 738 7Q744 -7 757 7Z"/><path class="nuqta" fill="var(--nuqta,currentColor)" d="M408 516Q410 513 416 514Q456 528 487 556Q491 560 488 564L441 640Q438 645 431 639Q427 636 410 625Q393 614 361 595Q356 592 359 589Z"/></symbol>
+<symbol id="star" viewBox="0 0 80 80"><path fill="none" stroke="currentColor" stroke-width="4" d="M40 3 50.600 14.400H65.600V29.400L77 40 65.600 50.600V65.600H50.600L40 77 29.400 65.600H14.400V50.600L3 40 14.400 29.400V14.400H29.400Z"/><path fill="currentColor" d="M40 31 49 40 40 49 31 40Z"/></symbol>
+</defs></svg>
+
+<header class="site-header" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><svg viewBox="0 0 84 84" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M9 82V37C9 21 29 13 42 3 55 13 75 21 75 37V82Z"/><svg x="21" y="32" width="42" height="34"><use href="#ba"/></svg></svg>Bashar Ibrahim</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Main"><ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#writing">Publications</a></li>
+      <li><a href="#culture">Culture</a></li>
+      <li><a class="cta" href="#contact">Contact</a></li>
+    </ul></nav>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="name">
+  <div class="hero-text">
+    <p class="label">Dubai, United Arab Emirates</p>
+    <h1 id="name">Bashar Ibrahim</h1>
+    <p class="role">Interpreter, Lecturer &amp; <span class="keep">Refugee-Law Consultant</span></p>
+    <p class="lead">Over 25 years of experience connecting languages, cultures, education, and human rights.</p>
+    <div class="actions"><a class="btn" href="#contact">Get in Touch</a><a class="btn btn-line" href="#experience">Explore Experience <span class="arrow" aria-hidden="true">→</span></a></div>
+  </div>
+  <div class="hero-art">
+    <div class="arch">
+      <div><img src="images/portrait.webp" srcset="images/sm/portrait-480.webp 480w, images/portrait.webp 827w" sizes="(max-width:719px) 290px, 480px" width="827" height="881" fetchpriority="high" alt="Portrait of Bashar Ibrahim, grey-haired with a short beard, in a blue polo shirt"></div>
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path fill="none" stroke="var(--gold)" stroke-width="1.25" vector-effect="non-scaling-stroke" d="M.5 102V40C.5 20 28 12 50 .5 72 12 99.500 20 99.500 40V102"/></svg>
+    </div>
+  </div>
+  <div class="hero-names">
+    <div lang="ar" dir="rtl"><p class="n">بشار إبراهيم</p><p class="meta">مترجم ومحاضر ومستشار في قانون اللاجئين</p></div>
+    <div lang="sr"><p class="n">Башар Ибрахим</p><p class="meta">Преводилац, предавач и саветник за избегличко право</p></div>
+  </div>
+</section>
+
+<section class="section" id="about" aria-labelledby="h-about"><div class="wrap">
+  <div class="grid about">
+    <p class="label">About</p>
+    <h2 id="h-about">From Mosul to Belgrade, Toronto and Dubai</h2>
+    <div class="about-main stack">
+      <p class="lead">Bashar Ibrahim is an Iraqi-Canadian academic and language professional based in Dubai. He has worked for more than 25 years in higher education, translation and interpretation, human rights law and refugee protection.</p>
+      <p>He is Lead Translator/Interpreter at Kellogg Brown &amp; Root (KBR), Iraq MPC. He has also worked with government institutions, diplomatic missions, universities and humanitarian agencies, among them the European Union, the Council of Europe and UNICEF.</p>
+      <p class="meta">Between 1999 and 2003, before university lecturing, he was operation, research and market development director for European Tobacco Int. in the Balkans.</p>
+    </div>
+    <div class="about-side">
+      <h3>Languages</h3>
+      <ul class="langs">
+        <li><b lang="ar">العربية</b><span>Arabic<small>Native</small></span></li>
+        <li><b>English</b><span>English<small>Excellent, spoken and written</small></span></li>
+        <li><b lang="sr">Српскохрватски</b><span>Serbo-Croatian<small>Excellent, spoken and written</small></span></li>
+        <li><b lang="fr">Français</b><span>French<small>Fair knowledge</small></span></li>
+      </ul>
+    </div>
+  </div>
+  <dl class="facts">
+    <div><dt>Years of professional experience</dt><dd>25<span>+</span></dd></div>
+    <div><dt>Postgraduate degrees</dt><dd>6</dd></div>
+    <div><dt>Years of professional lecturing</dt><dd>14</dd></div>
+    <div><dt>Languages, in three scripts</dt><dd>4</dd></div>
+  </dl>
+</div></section>
+
+<section class="section alt" id="expertise" aria-labelledby="h-exp"><div class="wrap">
+  <p class="label">Expertise</p>
+  <h2 id="h-exp">Three disciplines, one practice</h2>
+  <ul class="trio">
+    <li><div class="top"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 10h34v24H22l-9 9v-9H6Z"/><path d="M46 22h12v24h-7v9l-9-9H28v-6"/><path fill="var(--mark)" stroke="none" d="m23 17.500 4.500 4.500-4.500 4.500-4.500-4.500Z"/></svg><span class="no" aria-hidden="true">01</span></div>
+      <h3>Interpretation &amp; Translation</h3><p>Arabic, English and Serbian for heads of state, ministries and international organisations. Written, consecutive and simultaneous work, and subtitling.</p><a class="link" href="#interpreting">Interpreting experience <span class="arrow" aria-hidden="true">→</span></a></li>
+    <li><div class="top"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 58V28C8 17 23 12 32 5c9 7 24 12 24 23v30Z"/><path d="M19 58V37c0-7 7-10 13-15 6 5 13 8 13 15v21"/><path fill="var(--mark)" stroke="none" d="m32 38 4.500 4.500L32 47l-4.500-4.500Z"/></svg><span class="no" aria-hidden="true">02</span></div>
+      <h3>Human Rights &amp; Refugee Protection</h3><p>Legal protection, monitoring and case work with refugees in Croatia, Serbia and Canada, backed by postgraduate degrees in human rights law and refugee protection.</p><a class="link" href="#protection">Protection experience <span class="arrow" aria-hidden="true">→</span></a></li>
+    <li><div class="top"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M32 18C25 11 15 10 5 11v38c10-1 20 0 27 7 7-7 17-8 27-7V11c-10-1-20 0-27 7Z"/><path d="M32 18v38"/><path fill="var(--mark)" stroke="none" d="m18.500 26 4.500 4.500-4.500 4.500-4.500-4.500Z"/></svg><span class="no" aria-hidden="true">03</span></div>
+      <h3>Teaching &amp; Academic Consulting</h3><p>Lecturing in Arabic, English, linguistics and Islamic civilization, with courses and advice on human rights law, refugee law and social justice policy.</p><a class="link" href="#teaching">Teaching experience <span class="arrow" aria-hidden="true">→</span></a></li>
+  </ul>
+</div></section>
+
+<div id="experience">
+<section class="section" id="interpreting" aria-labelledby="h-int"><div class="wrap">
+  <div class="grid intro">
+    <div class="intro-text"><p class="label">Experience</p><h2 id="h-int">Interpreting and translation</h2>
+      <p class="lead">Bashar interprets between Arabic, English and Serbian at the level of heads of state and ministers. His work covers written, consecutive and simultaneous translation as well as subtitling, across thousands of documents and dozens of conferences, workshops and other events in several countries.</p></div>
+    <aside class="now on-dark" aria-label="Current position"><p class="label">Current Position</p><h3>Lead Translator/Interpreter</h3><p class="meta">Kellogg Brown &amp; Root (KBR), Iraq MPC<br>Dubai, Aug 2025 – Present</p>
+      <p>He translates technical and administrative documents, reports and presentations between English and Arabic, and keeps terminology consistent across the translation team.</p></aside>
+  </div>
+  <div class="grid lead-photos">
+    <figure><a class="shot" href="images/president-of-serbia.jpg"><img src="images/president-of-serbia.jpg" srcset="images/sm/president-of-serbia-480.webp 480w, images/sm/president-of-serbia-960.webp 960w, images/president-of-serbia.jpg 1440w" sizes="(max-width:719px) 92vw, 820px" width="1440" height="960" loading="lazy" decoding="async" alt="Bashar, in glasses and a grey suit, seated beside the President of Serbia at a long meeting table while photographers work behind them"></a><figcaption>Interpreting for the President of Serbia</figcaption></figure>
+    <figure><a class="shot" href="images/state-meeting-wide.jpg"><img src="images/state-meeting-wide.jpg" srcset="images/sm/state-meeting-wide-480.webp 480w, images/state-meeting-wide.jpg 720w" sizes="(max-width:719px) 46vw, 400px" width="720" height="404" loading="lazy" decoding="async" alt="Two delegations facing each other along a polished wooden table"></a><figcaption>Two delegations at the presidential meeting table</figcaption></figure>
+    <figure><a class="shot" href="images/state-meeting-table.jpg"><img src="images/state-meeting-table.jpg" srcset="images/sm/state-meeting-table-480.webp 480w, images/state-meeting-table.jpg 672w" sizes="(max-width:719px) 46vw, 400px" width="672" height="447" loading="lazy" decoding="async" alt="Bashar taking notes beside the President of Serbia, seen from the end of the table"></a><figcaption>Taking notes beside the President</figcaption></figure>
+  </div>
+  <div class="grid dip sub">
+    <div class="dip-text"><h3>Diplomatic Assignments</h3><p class="meta">Freelance interpreting since October 2013</p>
+      <ul class="big"><li>President of Serbia</li><li>Speaker of the National Assembly of Serbia</li><li>Serbian Minister of Foreign Affairs</li><li>Slovenian Ministry of Foreign Affairs</li></ul></div>
+    <figure><a class="shot" href="images/speaker-of-parliament.jpg"><img src="images/speaker-of-parliament.jpg" srcset="images/sm/speaker-of-parliament-480.webp 480w, images/sm/speaker-of-parliament-960.webp 960w, images/speaker-of-parliament.jpg 1125w" sizes="(max-width:899px) 92vw, 620px" width="1125" height="632" loading="lazy" decoding="async" alt="The Speaker of the Serbian Parliament shows documents in glass display cases to visitors, with Bashar standing behind"></a><figcaption>With the Speaker of the National Assembly of Serbia</figcaption></figure>
+  </div>
+  <div class="grid trust sub">
+    <div><h3>Selected Clients</h3><ul class="rows"><li class="key">Council of Europe</li><li class="key">European Union</li><li>GIZ, the German agency for international cooperation</li><li>Marshall Fund</li><li>Balkan Investigative Reporting Network (BIRN)</li><li>Centre for Applied Nonviolent Action and Strategies (CANVAS)</li><li>Belgrade Fund for Political Excellence</li></ul></div>
+    <div><h3>Accreditation</h3><ul class="rows"><li><span class="key">Accredited translator</span><br>Council of Europe and European Union</li><li><span class="key">Certified translator</span><br>Arabic and English, Iraqi Translators Association</li></ul></div>
+    <div><h3>Professional Memberships</h3><ul class="rows"><li>Association of Translators and Interpreters of Ontario, member and certification candidate</li><li>Iraqi Translators Association</li><li>World Association of Arab Translators and Linguists (WATA)</li></ul></div>
+  </div>
+</div></section>
+
+<section class="section alt" id="protection" aria-labelledby="h-pro"><div class="wrap">
+  <p class="label">Experience</p>
+  <h2 id="h-pro">Refugee protection</h2>
+  <p class="lead under">He began as a volunteer in Belgrade in 2014, then worked in transit and admission camps in Croatia and Serbia through the refugee crisis. Later he prepared international protection claims in Canada.</p>
+  <div class="grid route">
+    <ol class="line">
+      <li><p class="date">Sep 2014 – Sep 2015</p><h3>Gejrat Humanitarian Organisation</h3><p class="pos">Humanitarian assistant volunteer</p><p class="loc">Belgrade, Serbia</p><p>Gave out relief materials, hot meals and clothes, arranged temporary accommodation, and raised public awareness of asylum-seekers’ rights.</p></li>
+      <li><p class="date">Sep 2015 – Jan 2016</p><h3>Save the Children UK</h3><p class="pos">Protection assistant and interpreter</p><p class="loc">Opatovac, Vukovar and Slavonski Brod camps, Croatia</p><p>Legal protection, monitoring, assessment and cultural mediation.</p></li>
+      <li><p class="date">Feb 2016 – Apr 2016</p><h3>Danish Refugee Council</h3><p class="pos">Protection assistant and interpreter</p><p class="loc">Šid and Adaševci camps, Serbia</p><p>The same protection work, coordinated with partner agencies.</p></li>
+      <li><p class="date">Apr 2016 – Jul 2016</p><h3>UNICEF</h3><p class="pos">Consultant</p><p class="loc">Preševo, Kelebia and Horgoš camps, Serbia</p><p>Legal protection, evaluation and coordination with stakeholders.</p></li>
+      <li><p class="date">Aug 2016 – Jul 2018</p><h3>I’m Human Organisation</h3><p class="pos">Protection officer and program coordinator</p><p class="loc">Serbia</p><p>Ran Council of Europe projects with partners in Serbia, Spain, Sweden, Germany and Italy.</p></li>
+      <li><p class="date">Oct 2020 – Jun 2023</p><h3>Canada Safe Haven Immigration Consulting</h3><p class="pos">Refugee case processing associate</p><p class="loc">Canada</p><p>Prepared in-land and out-land protection claims, researched countries of origin and interviewed applicants.</p></li>
+    </ol>
+    <div class="field">
+      <figure><a class="shot" href="images/unicef-field.jpg"><img src="images/unicef-field.jpg" srcset="images/sm/unicef-field-480.webp 480w, images/sm/unicef-field-960.webp 960w, images/unicef-field.jpg 1600w" sizes="(max-width:899px) 92vw, 600px" width="1600" height="1200" loading="lazy" decoding="async" alt="Bashar in a UNICEF shirt talking with children and a fellow aid worker beside tents and a razor-wire fence; faces of refugees are blurred"></a><figcaption>With UNICEF among families camped by the fence, Serbia, 2016</figcaption></figure>
+      <figure><a class="shot" href="images/save-the-children.jpg"><img src="images/save-the-children.jpg" srcset="images/sm/save-the-children-480.webp 480w, images/save-the-children.jpg 729w" sizes="(max-width:899px) 30vw, 200px" width="729" height="972" loading="lazy" decoding="async" alt="Bashar in a red fleece inside a field tent, holding a phone"></a><figcaption>Save the Children UK</figcaption></figure>
+      <figure><a class="shot" href="images/danish-refugee-council.jpg"><img src="images/danish-refugee-council.jpg" srcset="images/sm/danish-refugee-council-480.webp 480w, images/sm/danish-refugee-council-960.webp 960w, images/danish-refugee-council.jpg 1100w" sizes="(max-width:899px) 30vw, 200px" width="1100" height="1467" loading="lazy" decoding="async" alt="Bashar in a Danish Refugee Council vest holding a small child whose face is blurred"></a><figcaption>Danish Refugee Council</figcaption></figure>
+      <figure><a class="shot" href="images/unicef-portrait.jpg"><img src="images/unicef-portrait.jpg" srcset="images/sm/unicef-portrait-480.webp 480w, images/unicef-portrait.jpg 640w" sizes="(max-width:899px) 30vw, 200px" width="640" height="960" loading="lazy" decoding="async" alt="Bashar in a UNICEF shirt at the camp; faces of refugees are blurred"></a><figcaption>UNICEF</figcaption></figure>
+    </div>
+  </div>
+</div></section>
+
+<section class="section" id="teaching" aria-labelledby="h-tea"><div class="wrap">
+  <div class="grid lesson">
+    <figure><a class="shot" href="images/teaching-madina.jpg"><img src="images/teaching-madina.jpg" srcset="images/sm/teaching-madina-480.webp 480w, images/sm/teaching-madina-960.webp 960w, images/teaching-madina.jpg 1600w" sizes="(max-width:899px) 92vw, 740px" width="1600" height="900" loading="lazy" decoding="async" alt="Bashar standing in front of a class beside a banner of Arabic calligraphy, seen over students’ shoulders"></a><figcaption>Teaching Arabic at Madina Institute in Mississauga, Canada</figcaption></figure>
+    <div class="lesson-text"><p class="label">Experience</p><h2 id="h-tea">Teaching and lecturing</h2><p class="lead">Fourteen years of lecturing in several languages, and more than fifteen of private and online classes in Arabic, English and IELTS preparation. He also co-supervised master’s theses by Libyan students at the University of Belgrade.</p></div>
+  </div>
+  <h3 class="sub">University appointments</h3>
+  <div class="grid chair"><p class="date">2003 – 2013</p><div class="chair-main"><h4>University of Belgrade</h4><p class="meta">Lecturer, Department of Orientalism, Faculty of Philology, Serbia</p></div><p>Arabic from basic to advanced, Islamic civilization, art and architecture, and Oriental studies.</p></div>
+  <ol class="posts">
+    <li><p class="date">2007 – 2009</p><h4>University of the Union of Faculties of South-eastern Europe</h4><p class="meta">Lecturer, Faculty of Business and Law Studies, Serbia</p><p>Legal and business English, semantics, pragmatics and discourse analysis.</p></li>
+    <li><p class="date">2005 – 2007</p><h4>University of Novi Pazar</h4><p class="meta">Lecturer, Faculty of Humanities, Pančevo branch, Serbia</p><p>English language, theories of translation and interpretation studies, to classes of 40 and more.</p></li>
+    <li><p class="date">1997 – 1998</p><h4>University of Mosul</h4><p class="meta">Research assistant, Department of English Language, College of Education, Iraq</p><p>Research and teaching support, language laboratories and seminars.</p></li>
+  </ol>
+  <h3 class="sub">Independent teaching and advising</h3>
+  <ol class="posts two">
+    <li><p class="date">2017 – Present</p><h4>Human rights and refugee law</h4><p class="meta">Freelance lecturer and advisor</p><p>Human rights law, refugee law and social justice policy. Consultant and coordinator at Nelo Immigration and Community Services, Toronto.</p></li>
+    <li><p class="date">2013 – Present</p><h4>Arabic and English</h4><p class="meta">Freelance lecturer and tutor</p><p>Arabic for foreigners, dialects, Islamic culture and art, business and legal English, linguistics and translation studies.</p></li>
+  </ol>
+</div></section>
+</div>
+
+<section id="education" aria-labelledby="h-edu">
+  <div class="edu-head on-dark pattern"><div class="wrap grid edu-grid">
+    <div class="edu-text"><p class="label">Education</p><h2 id="h-edu">Degrees and diplomas</h2><p class="lead">Six postgraduate degrees from universities in Serbia, Canada, the United Kingdom and the United States, spanning law, education, language and leadership.</p><p>Open any diploma to read it. Dates of birth and serial numbers are masked.</p></div>
+    <div class="grads">
+      <figure><a class="shot" href="images/toronto-graduation.jpg"><img src="images/toronto-graduation.jpg" srcset="images/sm/toronto-graduation-480.webp 480w, images/sm/toronto-graduation-960.webp 960w, images/toronto-graduation.jpg 1600w" sizes="(max-width:899px) 92vw, 680px" width="1600" height="1026" loading="lazy" decoding="async" alt="Bashar in a graduation gown, making victory signs on the lawn in front of University College, Toronto"></a><figcaption>Graduation day, University of Toronto</figcaption></figure>
+      <figure><a class="shot" href="images/toronto-graduation-2.jpg"><img src="images/toronto-graduation-2.jpg" srcset="images/sm/toronto-graduation-2-480.webp 480w, images/toronto-graduation-2.jpg 912w" sizes="(max-width:599px) 42vw, 240px" width="912" height="880" loading="lazy" decoding="async" alt="Bashar smiling with raised hands in his graduation gown at the University of Toronto"></a></figure>
+    </div>
+  </div></div>
+  <div class="section alt"><div class="wrap">
+    <div class="group"><h3>Postgraduate degrees</h3><ol class="docs">
+      <li><a class="shot" href="images/diploma-emba.jpg" data-title="Executive MBA in Strategic Leadership" data-sub="Valar Institute, Quantic School of Business and Technology, Washington, D.C., September 2026"><img src="images/diploma-emba.jpg" srcset="images/sm/diploma-emba-480.webp 480w, images/sm/diploma-emba-960.webp 960w, images/diploma-emba.jpg 1600w" sizes="(max-width:599px) 124px, (max-width:1023px) 44vw, 400px" width="1600" height="1236" loading="lazy" decoding="async" alt="Scan of the diploma: Executive MBA in Strategic Leadership"></a><div><h4>Executive MBA in Strategic Leadership</h4><p class="inst">Valar Institute, Quantic School of Business and Technology, Washington, D.C.</p><p class="meta">September 2026</p><p class="honour">Full scholarship, final score 90.37</p></div></li>
+      <li><a class="shot" href="images/diploma-london.jpg" data-title="MA in Refugee Protection and Forced Migration Studies" data-sub="School of Advanced Study, University of London, December 2019"><img src="images/diploma-london.jpg" srcset="images/sm/diploma-london-480.webp 480w, images/sm/diploma-london-960.webp 960w, images/diploma-london.jpg 1124w" sizes="(max-width:599px) 124px, (max-width:1023px) 44vw, 400px" width="1124" height="1571" loading="lazy" decoding="async" alt="Scan of the diploma: MA in Refugee Protection and Forced Migration Studies"></a><div><h4>MA in Refugee Protection and Forced Migration Studies</h4><p class="inst">School of Advanced Study, University of London</p><p class="meta">December 2019</p><p class="honour">With Merit</p></div></li>
+      <li><a class="shot" href="images/diploma-toronto.jpg" data-title="Master of Education in Social Justice Education" data-sub="Ontario Institute for Studies in Education (OISE), University of Toronto, November 2019"><img src="images/diploma-toronto.jpg" srcset="images/sm/diploma-toronto-480.webp 480w, images/sm/diploma-toronto-960.webp 960w, images/diploma-toronto.jpg 1125w" sizes="(max-width:599px) 124px, (max-width:1023px) 44vw, 400px" width="1125" height="926" loading="lazy" decoding="async" alt="Scan of the diploma: Master of Education in Social Justice Education"></a><div><h4>Master of Education in Social Justice Education</h4><p class="inst">Ontario Institute for Studies in Education (OISE), University of Toronto</p><p class="meta">November 2019</p></div></li>
+      <li><a class="shot" href="images/diploma-llm.jpg" data-title="Master of Laws in Human Rights Law (LLM)" data-sub="Union University Faculty of Law, Belgrade, September 2017"><img src="images/diploma-llm.jpg" srcset="images/sm/diploma-llm-480.webp 480w, images/sm/diploma-llm-960.webp 960w, images/diploma-llm.jpg 1076w" sizes="(max-width:599px) 124px, (max-width:1023px) 44vw, 400px" width="1076" height="1600" loading="lazy" decoding="async" alt="Scan of the diploma: Master of Laws in Human Rights Law (LLM)"></a><div><h4>Master of Laws in Human Rights Law (LLM)</h4><p class="inst">Union University Faculty of Law, Belgrade</p><p class="meta">September 2017</p><p class="honour">Ranked first, average 9.00 of 10</p></div></li>
+      <li><a class="shot" href="images/diploma-belgrade-ma.jpg" data-title="MA in Teaching Language and Literature" data-sub="Faculty of Philology, University of Belgrade, December 2013"><img src="images/diploma-belgrade-ma.jpg" srcset="images/sm/diploma-belgrade-ma-480.webp 480w, images/sm/diploma-belgrade-ma-960.webp 960w, images/diploma-belgrade-ma.jpg 1174w" sizes="(max-width:599px) 124px, (max-width:1023px) 44vw, 400px" width="1174" height="1600" loading="lazy" decoding="async" alt="Scan of the diploma: MA in Teaching Language and Literature"></a><div><h4>MA in Teaching Language and Literature</h4><p class="inst">Faculty of Philology, University of Belgrade</p><p class="meta">December 2013</p><p class="honour">Thesis marked 10 of 10</p></div></li>
+      <li><a class="shot" href="images/diploma-magister.jpg" data-title="Magister in Philology" data-sub="Faculty of Philology, University of Belgrade, June 2004"><img src="images/diploma-magister.jpg" srcset="images/sm/diploma-magister-480.webp 480w, images/diploma-magister.jpg 1074w" sizes="(max-width:599px) 124px, (max-width:1023px) 44vw, 400px" width="1074" height="1600" loading="lazy" decoding="async" alt="Scan of the diploma: Magister in Philology"></a><div><h4>Magister in Philology</h4><p class="inst">Faculty of Philology, University of Belgrade</p><p class="meta">June 2004</p><p class="honour">Graduated with honours</p></div></li>
+    </ol></div>
+    <div class="group"><h3>Undergraduate studies and professional certificate</h3><ol class="docs">
+      <li><a class="shot" href="images/diploma-mosul.jpg" data-title="BA in English Language Teaching" data-sub="College of Education, University of Mosul, June 1996"><img src="images/diploma-mosul.jpg" srcset="images/sm/diploma-mosul-480.webp 480w, images/sm/diploma-mosul-960.webp 960w, images/diploma-mosul.jpg 1600w" sizes="(max-width:599px) 124px, (max-width:1023px) 44vw, 400px" width="1600" height="1144" loading="lazy" decoding="async" alt="Scan of the diploma: BA in English Language Teaching"></a><div><h4>BA in English Language Teaching</h4><p class="inst">College of Education, University of Mosul</p><p class="meta">June 1996</p><p class="honour">Ranked first on the graduation list</p></div></li>
+      <li><a class="shot" href="images/certificate-celta.jpg" data-title="CELTA, teaching English to adults" data-sub="Cambridge English Language Assessment, November 2016"><img src="images/certificate-celta.jpg" srcset="images/sm/certificate-celta-480.webp 480w, images/sm/certificate-celta-960.webp 960w, images/certificate-celta.jpg 1125w" sizes="(max-width:599px) 124px, (max-width:1023px) 44vw, 400px" width="1125" height="1552" loading="lazy" decoding="async" alt="Scan of the diploma: CELTA, teaching English to adults"></a><div><h4>CELTA, teaching English to adults</h4><p class="inst">Cambridge English Language Assessment</p><p class="meta">November 2016</p></div></li>
+      <li class="noscan"><h4>Diploma in English Language Teaching</h4><p class="inst">Teachers Training Institute, Mosul</p><p class="meta">June 1992</p><p class="honour">Ranked first on the graduation list</p></li>
+    </ol></div>
+  </div></div>
+</section>
+
+<section class="section" id="courses" aria-labelledby="h-cou"><div class="wrap grid">
+  <div class="fold-intro"><p class="label">Education</p><h2 id="h-cou">Selected courses and certificates</h2><p>Open a subject to see the courses and who awarded them.</p></div>
+  <div class="folds">
+    <details><summary><h3>Leadership and Management</h3><span class="meta">11 entries</span><i aria-hidden="true"></i></summary><ul class="items">
+      <li>Project Management Professional Certificate<span>Google</span></li>
+      <li>Management Fundamentals<span>The Wharton School, University of Pennsylvania</span></li>
+      <li>Principles of Management<span>Whiting School of Engineering, Johns Hopkins University</span></li>
+      <li>Leading High-Performing Teams<span>Harvard Business School</span></li>
+      <li>Modern Theories of Leadership<span>Valar Institute at Quantic</span></li>
+      <li>Power and Influence<span>Valar Institute at Quantic</span></li>
+      <li>Cultural Intelligence<span>Valar Institute at Quantic</span></li>
+      <li>Leadership Best Practice<span>Cegos</span></li>
+      <li>Different Management Styles<span>Cegos</span></li>
+      <li>Handling Stress<span>Cegos</span></li>
+      <li>Self-awareness: Leadership Styles<span>UNHCR</span></li>
+    </ul></details>
+    <details><summary><h3>Humanitarian Response</h3><span class="meta">6 entries</span><i aria-hidden="true"></i></summary><ul class="items">
+      <li>Humanitarian Response to Conflict and Disaster<span>Harvard University</span></li>
+      <li>Building a Better Response<span>Harvard Humanitarian Initiative</span></li>
+      <li>Volunteer Orientation Workshop on Refugee Response<span>RedR UK</span></li>
+      <li>Core Commitments for Children<span>UNICEF</span></li>
+      <li>Evaluation in Humanitarian Settings<span>UNICEF</span></li>
+      <li>Managing in the Humanitarian Sector<span>Humanitarian Leadership Academy</span></li>
+    </ul></details>
+    <details><summary><h3>Human Rights and Refugee Law</h3><span class="meta">4 entries</span><i aria-hidden="true"></i></summary><ul class="items">
+      <li>International Human Rights<span>Université catholique de Louvain</span></li>
+      <li>Country of Origin Information in Determining Refugee Status<span>UNHCR</span></li>
+      <li>Rights of Refugees and Internally Displaced Persons<span>HREA</span></li>
+      <li>Violence against Women and Domestic Violence<span>HELP Programme</span></li>
+    </ul></details>
+    <details><summary><h3>Child Protection</h3><span class="meta">5 entries</span><i aria-hidden="true"></i></summary><ul class="items">
+      <li>Children’s Human Rights<span>University of Geneva</span></li>
+      <li>Child Protection in Emergencies: Priorities, Principles, and Practices<span>International Save the Children Alliance</span></li>
+      <li>Child Protection in Emergencies<span>Plan Academy International</span></li>
+      <li>The Best Interests of the Child<span>UNHCR</span></li>
+      <li>Rights of the Child<span>HREA</span></li>
+    </ul></details>
+    <details><summary><h3>Conflict Resolution</h3><span class="meta">2 entries</span><i aria-hidden="true"></i></summary><ul class="items">
+      <li>Conflict Analysis<span>United States Institute of Peace</span></li>
+      <li>Interfaith Conflict Resolution<span>United States Institute of Peace</span></li>
+    </ul></details>
+    <details><summary><h3>Software and Professional Tools</h3><span class="meta">2 entries</span><i aria-hidden="true"></i></summary><ul class="items">
+      <li>Excel from Beginner to Advanced<span>Office Newb</span></li>
+      <li>Microsoft Office and professional translation tools<span>Working experience</span></li>
+    </ul></details>
+  </div>
+</div></section>
+
+<section class="section alt" id="writing" aria-labelledby="h-wri"><div class="wrap">
+  <p class="label">Publications</p>
+  <h2 id="h-wri">Writing and research</h2>
+  <p class="lead under">His recent articles are published under the name Bashar AlHadla.</p>
+  <div class="grid press">
+    <article><p class="pub">Opinio Juris</p><p class="meta">3 September 2026</p><h3><a href="https://opiniojuris.org/2026/09/03/stripped-there-held-here-iraqs-burden-in-the-global-failure-to-repatriate-isis-foreign-terrorist-fighters/">Stripped There, Held Here: Iraq’s Burden in the Global Failure to Repatriate ISIS Foreign Terrorist Fighters</a></h3><a class="link" href="https://opiniojuris.org/2026/09/03/stripped-there-held-here-iraqs-burden-in-the-global-failure-to-repatriate-isis-foreign-terrorist-fighters/">Read on Opinio Juris <span class="arrow up" aria-hidden="true">↗</span></a></article>
+    <article><p class="pub">The Washington Institute</p><p class="meta">4 September 2024</p><h3><a href="https://www.washingtoninstitute.org/policy-analysis/iraqi-parliament-and-child-marriage-iraqi-child-rights-one-tight-spot-another">Iraqi Parliament and Child Marriage: Iraqi Child Rights from One Tight Spot to Another</a></h3><a class="link" href="https://www.washingtoninstitute.org/policy-analysis/iraqi-parliament-and-child-marriage-iraqi-child-rights-one-tight-spot-another">Read at The Washington Institute <span class="arrow up" aria-hidden="true">↗</span></a></article>
+  </div>
+  <div class="grid sub"><div class="fold-intro"><h3>Research archive</h3><p>Papers given at conferences, postgraduate theses and unpublished work.</p></div><div class="folds">
+    <details open><summary><h3>Conference Papers</h3><span class="meta">8 titles</span><i aria-hidden="true"></i></summary><ul class="items">
+      <li>The Pragmatic of Making the News in an Open Society<span>2nd Interdisciplinary Student Conference, Ljubljana, 2013</span></li>
+      <li>The Eternity of Ideology: Formation and Transformation<span>Culture: in Quest of a New Paradigm, Belgrade, 2013</span></li>
+      <li>The Relevance of Media Coverage<span>International Baku Forum of Young Scientists, Baku, 2013</span></li>
+      <li>The Exotericism of Leo Strauss’ Esotericism<span>The Answers of Philosophy, Alghero, 2012</span></li>
+      <li>The Implicatures of Knowledgeably Ignored Image: The Narcissism of Power<span>Science and Modern University, Niš, 2012</span></li>
+      <li>The Necessity of Illusions in Media: Roots, Excuses and Conduct<span>Science and Modern University, Niš, 2011</span></li>
+      <li>Reason and Revelation in Media: Modern in Classical Perspectives<span>The Philosophy of Media, Cres, 2011</span></li>
+      <li>Semantic Ambiguity in English<span>College of Education Multidisciplinary Conference, Mosul, 1996</span></li>
+    </ul></details>
+    <details><summary><h3>Postgraduate Theses</h3><span class="meta">5 titles</span><i aria-hidden="true"></i></summary><ul class="items">
+      <li>The Implementation of the “Safe Third Country” Concept in Dismissing Asylum Claims in Serbia Between 2008 and 2018<span>University of London, 2019</span></li>
+      <li>Sovereignty and the Prosecution of Gender-based Asylum Claims<span>University of Toronto, 2019</span></li>
+      <li>Citizenship Revocation of Foreign Terrorist Fighters Under International Human Rights Law<span>Union University, Belgrade, 2017</span></li>
+      <li>Leo Strauss’s Interpretation of the Poets in Plato’s Republic<span>University of Belgrade, 2013</span></li>
+      <li>The Use of Particular Conversational Implicatures in Arabic, English, and American Printed Political Debates and Interviews<span>University of Belgrade, 2004. The first MA thesis written in English at the department.</span></li>
+    </ul></details>
+    <details><summary><h3>Selected Unpublished Papers</h3><span class="meta">14 titles</span><i aria-hidden="true"></i></summary><ul class="items">
+      <li>Protection Elsewhere, Responsibility Elsewhere? The Drafting History of Article 31 and the Expansion of the ‘Safe Third Country’ Concept under the Refugee Convention</li>
+      <li>From Interrogation Rooms to Courtrooms: Iraq’s Torture Culture and Its International Human Rights Obligations</li>
+      <li>Religious Autonomy or Constitutional Evasion? Iraq’s Ja’fari Shiite Personal Status Code and the Limits of Article (41)</li>
+      <li>Standards of protection in 1951 Refugee Convention and its 1967 Protocol between now and then</li>
+      <li>Analysing refugee definition in Article 1(A)2 of the 1951 Refugee Convention</li>
+      <li>The protection of non-refoulement right in EU response to migration crisis</li>
+      <li>The increasing usage of violence against refugee children in EU countries on the Balkan route</li>
+      <li>Maltreated at the Heaven Door: The Hungarian Brutality towards Refugee Children</li>
+      <li>The violation of the right to asylum in Serbia</li>
+      <li>Empowering refugee victims of gender-based violence in Egypt</li>
+      <li>Humanitarian intervention and Human Rights</li>
+      <li>Biopower and tortured terrorist bodies in the War on Terror</li>
+      <li>The Failure of abolishing slavery in the modern Arab world</li>
+      <li>The queen of Sheba in ancient books and modern leadership theories</li>
+    </ul></details>
+  </div></div>
+</div></section>
+
+<section class="section" id="culture" aria-labelledby="h-cul"><div class="wrap">
+  <p class="label">Culture</p>
+  <h2 id="h-cul">Culture and community</h2>
+  <div class="grid life">
+    <figure class="life-a"><a class="shot" href="images/camera-river.jpg"><img src="images/camera-river.jpg" srcset="images/sm/camera-river-480.webp 480w, images/camera-river.jpg 960w" sizes="(max-width:899px) 92vw, 740px" width="960" height="540" loading="lazy" decoding="async" alt="Bashar photographing a river marina and bridge from a hillside"></a><figcaption>Out with the camera</figcaption></figure>
+    <div class="life-b"><h3>Poetry nights</h3><p>Organised and directed evenings on Rabia <span class="keep">al-Adawiyya</span>, Nizar Qabbani, Gibran Khalil, Mahmoud Darwish and the 1001 Arabian Nights.</p>
+      <ul class="poets" lang="ar" dir="rtl" aria-hidden="true"><li>رابعة العدوية</li><li>نزار قباني</li><li>جبران خليل</li><li>محمود درويش</li><li>ألف ليلة وليلة</li></ul></div>
+    <div class="life-c"><h3>Arabic calligraphy</h3><p>Member of the Iraqi Society of Calligraphers. Ran calligraphy courses and workshops at the University of Belgrade.</p>
+      <h3>Photography</h3><p>Bashar with his camera above a river marina, and beside a display of travel photographs.</p></div>
+    <figure class="life-d"><a class="shot" href="images/photo-wall.jpg"><img src="images/photo-wall.jpg" srcset="images/sm/photo-wall-480.webp 480w, images/photo-wall.jpg 960w" sizes="(max-width:899px) 92vw, 740px" width="960" height="640" loading="lazy" decoding="async" alt="Bashar in a dark suit beside a wall of framed photographs of old city streets and a river bridge"></a><figcaption>Beside a display of travel photographs</figcaption></figure>
+  </div>
+  <ul class="civic">
+    <li><h3>Interfaith dialogue</h3><p>Took part in the 5th and 6th Muslim Jewish Conferences, in Vienna in 2014 and Berlin in 2015, and held events on dialogue among the Abrahamic religions with the Gejrat Cultural Association.</p></li>
+    <li><h3>Public lectures</h3><p>Gave educational lectures at the American Corner in Belgrade and joined cultural events with the Belgrade Islamic Community.</p></li>
+    <li><h3>Minority rights</h3><p>Member of intercultural and religious integration programs for minorities in Serbia, and of Amnesty International.</p></li>
+  </ul>
+</div></section>
+</main>
+
+<footer class="contact on-dark pattern" id="contact">
+  <svg class="seal" viewBox="0 0 800 645" aria-hidden="true"><use href="#ba"/></svg>
+  <div class="wrap grid section">
+    <div class="contact-main"><p class="label">Contact</p><h2>Get in Touch</h2>
+      <p class="lead">For interpreting, translation, lecturing or refugee-law consulting, write to Bashar directly.</p>
+      <a class="mail" id="mail" href="mailto:basharalhadla@yahoo.com">basharalhadla<wbr>@yahoo.com</a>
+      <div class="actions"><a class="btn" href="mailto:basharalhadla@yahoo.com">Send an Email</a><button class="btn btn-line" id="copy" type="button"><span class="tick" aria-hidden="true"></span><span id="copy-text">Copy Email Address</span></button><a class="btn btn-line" href="https://www.linkedin.com/in/bashar-ibrahim-3a5083364/">LinkedIn <span class="arrow up" aria-hidden="true">↗</span></a></div>
+      <p class="vh" role="status" id="copy-status"></p></div>
+    <dl class="reach">
+      <div><dt>Phone</dt><dd><a href="tel:+971553929867">+971 55 392 9867</a></dd></div>
+      <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/bashar-ibrahim-3a5083364/">bashar-ibrahim</a></dd></div>
+      <div><dt>Location</dt><dd>Dubai, United Arab Emirates</dd></div>
+    </dl>
+  </div>
+  <div class="wrap foot"><p>© 2026 Bashar Ibrahim</p><a href="#top">Back to top <span aria-hidden="true">↑</span></a></div>
+</footer>
+
+<dialog class="viewer" id="viewer" aria-label="Image viewer">
+  <div class="v-top"><p class="v-count" id="v-count" aria-live="polite"></p><div class="v-tools"><button class="v-btn" id="v-out" type="button" aria-label="Zoom out">−</button><button class="v-btn v-level" id="v-level" type="button" aria-label="Reset zoom">100%</button><button class="v-btn" id="v-in" type="button" aria-label="Zoom in">+</button><button class="v-btn" id="v-close" type="button" autofocus>Close</button></div></div>
+  <div class="stage" id="stage"><img id="v-img" alt="" draggable="false"></div>
+  <div class="v-bottom"><button class="v-btn" id="v-prev" type="button">Previous</button><p class="v-cap"><b id="v-title"></b><span id="v-sub"></span></p><button class="v-btn" id="v-next" type="button">Next</button></div>
+</dialog>
+
+<script>
+{
+const $=id=>document.getElementById(id), all=(s,r=document)=>[...r.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)');
+
+/* Header: border on scroll, reading progress, active section */
+const header=document.querySelector('.site-header'), bar=document.querySelector('.progress'), links=all('.nav a'),
+  targets=links.map(a=>document.querySelector(a.getAttribute('href')));
+let queued=false;
+const onScroll=()=>{queued=false;
+  const max=document.documentElement.scrollHeight-innerHeight, y=scrollY;
+  header.classList.toggle('stuck',y>8); bar.style.transform=`scaleX(${max>0?Math.min(1,y/max):0})`;
+  let on=-1; targets.forEach((t,i)=>{if(t.getBoundingClientRect().top<innerHeight*.4)on=i}); if(max-y<4)on=links.length-1;
+  links.forEach((a,i)=>i===on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
+const queue=()=>{if(!queued){queued=true;requestAnimationFrame(onScroll)}};
+addEventListener('scroll',queue,{passive:true}); addEventListener('resize',queue); onScroll();
+
+/* Mobile menu */
+const nav=$('nav'), menu=document.querySelector('.menu-btn'), rest=[$('main'),$('contact')];
+const setMenu=open=>{nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',open);document.body.style.overflow=open?'hidden':'';rest.forEach(e=>e.inert=open)};
+menu.addEventListener('click',()=>setMenu(menu.getAttribute('aria-expanded')!=='true'));
+nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);menu.focus()}});
+matchMedia('(min-width:1024px)').addEventListener('change',()=>setMenu(false));
+
+/* Gentle entrance. Nothing is hidden beforehand, so the page is complete without this script. */
+if('IntersectionObserver'in window&&!calm.matches){
+  const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('rise');seen.unobserve(e.target)}}));
+  all('.section h2,.section figure,.trio li,.line li,.docs li,.press article,.civic li,.facts div,.posts li').forEach(e=>{if(e.getBoundingClientRect().top>innerHeight)seen.observe(e)});
+}
+
+/* Accordions: native details, with height animated where motion is welcome */
+all('details').forEach(d=>{const s=d.querySelector('summary'), b=d.querySelector('.items'); let run;
+  s.addEventListener('click',e=>{if(calm.matches||!b.animate)return; e.preventDefault(); run?.cancel();
+    const opening=!d.open||d.classList.contains('closing'); d.classList.toggle('closing',!opening); d.open=true; b.style.overflow='hidden';
+    const h=b.offsetHeight+'px'; run=b.animate({height:opening?['0px',h]:[h,'0px'],opacity:opening?[0,1]:[1,0]},{duration:320,easing:'cubic-bezier(.2,.7,.2,1)'});
+    run.onfinish=()=>{b.style.overflow='';d.classList.remove('closing');d.open=opening}})});
+
+/* Images that fail: try the original file, then show the description */
+all('main img').forEach(i=>{const fail=()=>{if(i.srcset){i.removeAttribute('srcset');return}const a=i.closest('.shot');if(a){a.dataset.alt=i.alt;a.classList.add('missing')}};
+  i.addEventListener('error',fail); if(i.complete&&i.currentSrc&&!i.naturalWidth)fail()});
+
+/* Full-screen viewer, with separate collections for photographs and documents */
+const V=$('viewer'), stage=$('stage'), img=$('v-img'), shots=all('.shot'),
+  sets={photo:shots.filter(a=>!a.dataset.title),doc:shots.filter(a=>a.dataset.title)};
+let set, at=0, z=1, x=0, y=0; const MAX=6, pts=new Map();
+const place=ease=>{const mx=Math.max(0,(img.offsetWidth*z-stage.clientWidth)/2), my=Math.max(0,(img.offsetHeight*z-stage.clientHeight)/2);
+  x=Math.max(-mx,Math.min(mx,x)); y=Math.max(-my,Math.min(my,y)); stage.classList.toggle('ease',!!ease); stage.classList.toggle('zoomed',z>1);
+  img.style.transform=`translate(${x}px,${y}px) scale(${z})`; $('v-level').textContent=Math.round(z*100)+'%'; $('v-out').disabled=z<=1; $('v-in').disabled=z>=MAX};
+const zoom=(to,cx=0,cy=0,ease=true)=>{to=Math.max(1,Math.min(MAX,to)); x=cx-(cx-x)*to/z; y=cy-(cy-y)*to/z; z=to; place(ease)};
+const show=i=>{at=(i+set.length)%set.length; const a=set[at], t=a.querySelector('img'); z=1;x=y=0; img.src=a.getAttribute('href'); img.alt=t.alt; place();
+  $('v-count').textContent=`${set===sets.doc?'Document':'Photograph'} ${at+1} of ${set.length}`;
+  $('v-title').textContent=a.dataset.title||''; $('v-sub').textContent=a.dataset.sub||a.parentNode.querySelector('figcaption')?.textContent||t.alt};
+shots.forEach(a=>a.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||a.classList.contains('missing')){if(a.classList.contains('missing'))e.preventDefault();return}
+  e.preventDefault(); set=a.dataset.title?sets.doc:sets.photo; V.showModal(); show(set.indexOf(a))}));
+$('v-prev').onclick=()=>show(at-1); $('v-next').onclick=()=>show(at+1); $('v-close').onclick=()=>V.close();
+$('v-in').onclick=()=>zoom(z*1.5); $('v-out').onclick=()=>zoom(z/1.5); $('v-level').onclick=()=>zoom(1);
+V.addEventListener('close',()=>set[at].focus({preventScroll:true}));
+addEventListener('keydown',e=>{if(!V.open)return; const k={ArrowLeft:()=>show(at-1),ArrowRight:()=>show(at+1),'+':()=>zoom(z*1.5),'=':()=>zoom(z*1.5),'-':()=>zoom(z/1.5),0:()=>zoom(1)}[e.key]; if(k){e.preventDefault();k()}});
+const mid=e=>{const r=stage.getBoundingClientRect(); return[e.clientX-r.left-r.width/2,e.clientY-r.top-r.height/2]};
+let start, pinch=0, moved=false;
+stage.addEventListener('pointerdown',e=>{stage.setPointerCapture(e.pointerId); pts.set(e.pointerId,mid(e)); moved=pts.size>1; if(pts.size===1)start={p:mid(e),x,y}; pinch=0});
+stage.addEventListener('pointermove',e=>{if(!pts.has(e.pointerId))return; pts.set(e.pointerId,mid(e)); const p=[...pts.values()];
+  if(p.length===2){const d=Math.hypot(p[0][0]-p[1][0],p[0][1]-p[1][1]), c=[(p[0][0]+p[1][0])/2,(p[0][1]+p[1][1])/2]; if(pinch)zoom(z*d/pinch,c[0],c[1],false); pinch=d; moved=true}
+  else if(start){const dx=p[0][0]-start.p[0], dy=p[0][1]-start.p[1]; if(Math.hypot(dx,dy)>8)moved=true; if(z>1){x=start.x+dx;y=start.y+dy;place()}else if(moved){stage.classList.remove('ease');img.style.transform=`translateX(${dx*.6}px)`}}});
+const up=e=>{if(!pts.has(e.pointerId))return; const p=pts.get(e.pointerId), one=pts.size===1; pts.delete(e.pointerId); pinch=0;
+  if(one&&start&&z===1){const dx=p[0]-start.p[0]; if(moved&&Math.abs(dx)>60&&e.type==='pointerup')show(at+(dx<0?1:-1)); else if(moved)place(true)}
+  if(one&&!moved&&e.type==='pointerup'&&document.elementsFromPoint(e.clientX,e.clientY).includes(img))z>1?zoom(1):zoom(2.5,p[0],p[1]);
+  if(one)start=null; else{const q=[...pts.values()][0]; start={p:q,x,y}; moved=true}};
+stage.addEventListener('pointerup',up); stage.addEventListener('pointercancel',up);
+stage.addEventListener('wheel',e=>{e.preventDefault(); const c=mid(e); zoom(z*Math.exp(-e.deltaY*.0022),c[0],c[1],false)},{passive:false});
+addEventListener('resize',()=>{if(V.open)place()});
+
+/* Copy the email address */
+let back;
+$('copy').onclick=async()=>{const t=$('copy-text'), tick=document.querySelector('.tick'); let ok=true;
+  try{await navigator.clipboard.writeText('basharalhadla@yahoo.com')}catch{ok=false;getSelection().selectAllChildren($('mail'))}
+  t.textContent=ok?'Email Address Copied':'Selected, press copy'; $('copy-status').textContent=ok?'Email address copied':'Email address selected'; tick.textContent=ok?'✓':''; $('copy').classList.toggle('copied',ok);
+  clearTimeout(back); back=setTimeout(()=>{t.textContent='Copy Email Address';tick.textContent='';$('copy').classList.remove('copied');$('copy-status').textContent=''},2600)};
+}
+</script>
+</body>
+</html>
