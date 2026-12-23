@@ -280,7 +280,7 @@ summary i{position:relative;width:18px;height:18px;color:var(--brand)}summary i:
 {"@context":"https://schema.org","@type":"Person","name":"Bashar Ibrahim","alternateName":["بشار إبراهيم","Башар Ибрахим","Bashar AlHadla"],"jobTitle":"Lead Translator/Interpreter","description":"Interpreter, lecturer and refugee-law consultant","worksFor":{"@type":"Organization","name":"Kellogg Brown & Root (KBR)"},"address":{"@type":"PostalAddress","addressLocality":"Dubai","addressCountry":"AE"},"knowsLanguage":["ar","en","sr","fr"],"alumniOf":["University of London","University of Toronto","Union University Faculty of Law, Belgrade","University of Belgrade","University of Mosul","Quantic School of Business and Technology"],"sameAs":["https://www.linkedin.com/in/bashar-ibrahim-3a5083364/"]}
 </script>
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">Skip to content</a>
 
 <!-- Shared vector shapes -->
@@ -290,7 +290,7 @@ summary i{position:relative;width:18px;height:18px;color:var(--brand)}summary i:
 <symbol id="star" viewBox="0 0 80 80"><path fill="none" stroke="currentColor" stroke-width="4" d="M40 3 50.600 14.400H65.600V29.400L77 40 65.600 50.600V65.600H50.600L40 77 29.400 65.600H14.400V50.600L3 40 14.400 29.400V14.400H29.400Z"/><path fill="currentColor" d="M40 31 49 40 40 49 31 40Z"/></symbol>
 </defs></svg>
 
-<header class="site-header" id="top">
+<header class="site-header">
   <div class="wrap bar">
     <a class="brand" href="#top"><svg viewBox="0 0 84 84" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M9 82V37C9 21 29 13 42 3 55 13 75 21 75 37V82Z"/><svg x="21" y="32" width="42" height="34"><use href="#ba"/></svg></svg>Bashar Ibrahim</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
@@ -617,7 +617,7 @@ addEventListener('scroll',queue,{passive:true}); addEventListener('resize',queue
 const nav=$('nav'), menu=document.querySelector('.menu-btn'), rest=[$('main'),$('contact')];
 const setMenu=open=>{nav.classList.toggle('open',open);menu.setAttribute('aria-expanded',open);document.body.style.overflow=open?'hidden':'';rest.forEach(e=>e.inert=open)};
 menu.addEventListener('click',()=>setMenu(menu.getAttribute('aria-expanded')!=='true'));
-nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+header.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
 addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){setMenu(false);menu.focus()}});
 matchMedia('(min-width:1024px)').addEventListener('change',()=>setMenu(false));
 
